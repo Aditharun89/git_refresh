@@ -1,4 +1,4 @@
-passwords/
-*.txt
-*.log
-*.js
+passwords/*.txt
+passwords/*.log
+passwords/*.js
+
